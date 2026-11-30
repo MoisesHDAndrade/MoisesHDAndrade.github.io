@@ -77,9 +77,17 @@ const badgeClass = {
           <li v-for="(feat, i) in project.features" :key="i">{{ feat }}</li>
         </ul>
 
+        <div v-if="project.clientValue" class="cv-value-box mb-3">
+          <div class="cv-value-label">
+            <i class="bi bi-graph-up-arrow me-1" aria-hidden="true"></i>Why {{ project.name }}?
+          </div>
+          <p class="mb-0 small">{{ project.clientValue }}</p>
+        </div>
+
         <div class="d-flex flex-wrap gap-1">
           <span v-for="t in project.tech" :key="t" class="cv-skill">{{ t }}</span>
         </div>
+        
       </div>
     </div>
   </article>

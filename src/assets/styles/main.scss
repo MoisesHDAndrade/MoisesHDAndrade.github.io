@@ -260,6 +260,23 @@ $card-cap-bg: transparent;
   background: linear-gradient(135deg, #fff, #f3f6fb);
 }
 
+.cv-value-box {
+  background: #f5f8fc;
+  border-left: 3px solid $primary;
+  border-radius: 0 0.45rem 0.45rem 0;
+  padding: 0.65rem 0.9rem;
+  color: #2b3441;
+}
+
+.cv-value-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: $primary;
+  margin-bottom: 0.2rem;
+}
+
 // ---------------------------------------------------------------------------
 // Portfolio Project Cards & Device Mockups
 // ---------------------------------------------------------------------------

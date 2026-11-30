@@ -28,6 +28,8 @@ export const resume = {
       statusTone: 'success',
       description:
         'A platform born from day-to-day construction site needs, currently used in my own daily workflow and being prepared for commercial launch with interest from small businesses.',
+      clientValue:
+        'Cuts quoting and reporting hours, eliminates rework with pinpoint photo markers on plans, builds client trust via shareable interactive reports, and centralises H&S / QA compliance.',
       features: [
         'Linear and area measurements directly on floor plans and drawings',
         'Inspection reports with visual markings and pins on drawings',
@@ -46,6 +48,8 @@ export const resume = {
       statusTone: 'secondary',
       description:
         'Web application built to simplify timesheet tracking and direct submission to employers, removing manual paperwork while keeping a clear record of worked hours and days/hours off. Reached 70 users before being discontinued.',
+      clientValue:
+        'Eliminates manual spreadsheets and payroll disputes by giving employers and workers one transparent record of hours worked, leave, and days off — validated by 70 active users.',
       features: [
         'Direct digital timesheet submission to employers',
         'Clear tracking of regular hours, days off, and leave',
@@ -63,6 +67,8 @@ export const resume = {
       statusTone: 'primary',
       description:
         'Personal entertainment web app that turns an IPTV playlist into a modern streaming-style catalog, complete with cover art, cast details, ratings, and runtime metadata — plus a mobile version ported with Capacitor.',
+      clientValue:
+        'Turns raw, hard-to-browse IPTV data into an intuitive streaming UX and demonstrates delivering a unified web + Capacitor mobile experience from a single codebase.',
       features: [
         'Transforms raw IPTV playlists into a streaming-style catalog',
         'Manages posters, cast/actors, ratings, and runtime metadata',
