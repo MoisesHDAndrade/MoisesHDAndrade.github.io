@@ -16,7 +16,7 @@ export const resume = {
     avatar: 'https://github.com/MoisesHDAndrade.png?size=320',
     linkedin: null, // e.g. 'https://www.linkedin.com/in/your-profile'
     summary:
-      'Full-Stack Developer and Project Supervisor with hands-on experience building web applications and leading site operations. Previously worked at Calyx as a Junior Software Engineer using NestJS, Vue.js, Node.js, Docker, MongoDB, and MySQL to troubleshoot and resolve platform bugs. Skilled in Python, Django, JavaScript, SQL, REST, GraphQL, and Kubernetes, with a practical, problem-solving mindset focused on process efficiency and reliability.',
+      'Full-Stack Developer and Project Supervisor with hands-on experience building web applications and leading site operations. Passionate about solving real-world problems through software, with a practical mindset focused on process efficiency, reliability, and continuous learning.',
   },
 
   projects: [
@@ -82,32 +82,16 @@ export const resume = {
 
   experience: [
     {
-      id: 'global-linings-supervisor',
-      role: 'Project Supervisor',
-      company: 'Global Linings',
-      category: 'construction',
-      start: '2024-04',
-      end: null,
-      highlights: [
-        'Support the successful delivery of plastering projects by coordinating daily site activities, maintaining quality standards, and allocating labour, materials, and resources efficiently.',
-        'Conduct regular Quality Assurance (QA) inspections and reports, monitor plasterboard installation and finishing standards, identify defects or non-conformances, and follow up on corrective actions.',
-        'Run regular Health & Safety toolbox talks, promote safe working practices, and keep site teams aware of hazards, procedures, and project-specific requirements.',
-        'Prepare and manage daywork reports for Site Manager approval, documenting additional works, labour requirements, site conditions, and variations.',
-        'Coordinate site material logistics: deliveries, availability monitoring, and forward planning so materials are available when and where they are needed.',
-        'Coordinate daily tasks and distribute work across installation teams, communicating priorities, monitoring progress, and resolving issues that may affect productivity or programme.',
-        'Liaise with Site Managers, Supervisors, trades, and installation teams to resolve problems related to drawings, specifications, site conditions, sequencing, access, and trade coordination.',
-      ],
-    },
-    {
       id: 'calyx-junior-dev',
       role: 'Junior Software Engineer',
       company: 'Calyx Eco Pty Ltd',
+      employmentType: 'Contractor',
       category: 'software',
       start: '2025-12',
       end: '2026-06',
       highlights: [
         'Maintained, troubleshot, and improved an existing full-stack platform as part of a software development team, contributing across front-end and back-end components.',
-        'Investigated, reproduced, diagnosed, and resolved defects using Vue.js and JavaScript on the front end and NestJS and Express on the back end — tracing issues to root cause, implementing fixes, and validating changes before deployment.',
+        'Reviewed and triaged open bug and support tickets, checking and reproducing reported issues across the Vue.js front end and NestJS/Express back end and working on fixes or escalating findings to the team.',
         'Enhanced existing features based on bug reports, user feedback, and business requirements, improving platform stability, reliability, performance, and user experience.',
         'Troubleshot data and API issues across GraphQL and REST services involving MySQL and MongoDB databases.',
         'Used Docker for consistent local development environments and supported testing and troubleshooting in Kubernetes-managed staging environments.',
@@ -124,25 +108,31 @@ export const resume = {
         'MySQL',
         'MongoDB',
         'Docker',
-        'Kubernetes',
+        // 'Kubernetes',
       ],
     },
     {
-      id: 'global-linings-leading-hand',
-      role: 'Leading Hand',
+      id: 'global-linings-supervisor',
+      role: 'Project Supervisor',
       company: 'Global Linings',
+      employmentType: 'Full-time Employee',
       category: 'construction',
-      start: '2021-06',
-      end: '2024-04',
+      start: '2024-04',
+      end: null,
       highlights: [
-        'Coordinated and supported a small team of plastering installers, ensuring daily works were completed safely, efficiently, and to the required quality standards.',
-        'Organised and distributed daily tasks, prioritising work according to project requirements, site conditions, programme deadlines, and resource availability.',
-        'Provided day-to-day guidance and technical support, ensuring work followed drawings, specifications, manufacturer requirements, and company standards.',
-        'Monitored progress and quality, identified issues early, and coordinated with Site Supervisors, Site Managers, and other trades to minimise delays and clashes.',
-        'Assisted with material planning and logistics, ensuring the team had the materials, tools, access, and information needed.',
-        'Contributed to project documentation: QA inspections and reports, site diaries, daywork reports, and timesheet and labour-hour checks.',
-        'Supported Health & Safety by delivering toolbox talks, identifying hazards, and reinforcing safe working practices.',
-        'Remained hands-on in plastering installation, troubleshooting problems and maintaining a high standard of workmanship.',
+        'Identified operational bottlenecks in daily site workflows and built two full-stack web applications during this period: NovaGenesis (an online timesheet & leave management system that reached 70 users) and SiteForce (a field management & blueprint measurement platform used in daily operations and preparing for commercial launch).',
+        'Support the successful delivery of plastering projects by coordinating daily site activities, maintaining quality standards, and allocating labour, materials, and resources efficiently.',
+        'Conduct regular Quality Assurance (QA) inspections and reports, monitor plasterboard installation and finishing standards, identify defects or non-conformances, and follow up on corrective actions.',
+        'Run regular Health & Safety toolbox talks, promote safe working practices, and keep site teams aware of hazards, procedures, and project-specific requirements.',
+        'Prepare and manage daywork reports for Site Manager approval, documenting additional works, labour requirements, site conditions, and variations.',
+        'Coordinate site material logistics: deliveries, availability monitoring, and forward planning so materials are available when and where they are needed.',
+        'Coordinate daily tasks and distribute work across installation teams, communicating priorities, monitoring progress, and resolving issues that may affect productivity or programme.',
+        'Liaise with Site Managers, Supervisors, trades, and installation teams to resolve problems related to drawings, specifications, site conditions, sequencing, access, and trade coordination.',
+      ],
+      tech: ['Django', 'Vue.js', 'JavaScript', 'PostgreSQL', 'Fabric.js'],
+      printHighlights: [
+        'Built two full-stack web applications to solve operational bottlenecks: NovaGenesis (online timesheet & leave management, 70 users) and SiteForce (field management & blueprint measurement, preparing for commercial launch).',
+        'Led daily site operations, team coordination, material logistics, Quality Assurance (QA) inspections, and Health & Safety compliance across plastering projects.',
       ],
     },
   ],
@@ -154,7 +144,11 @@ export const resume = {
     { group: 'Databases', items: ['MySQL', 'PostgreSQL', 'SQLite', 'MongoDB'] },
     {
       group: 'DevOps & Tools',
-      items: ['Docker', 'Kubernetes', 'Linux', 'Git', 'GitHub', 'DigitalOcean'],
+      items: ['Docker', 'Linux', 'Git', 'GitHub', 'DigitalOcean'],
+    },
+    {
+      group: 'Hardware & IoT',
+      items: ['ESP32', 'IoT Prototyping'],
     },
     {
       group: 'Leadership & Site',
@@ -170,6 +164,16 @@ export const resume = {
 
   languages: ['English', 'Portuguese'],
 
+  iot: [
+    {
+      title: 'Personal IoT & Embedded Projects',
+      platform: 'ESP32',
+      description:
+        'When I am not building or inventing software to solve everyday problems, I am building personal hardware and IoT projects with ESP32 — exploring automation, sensors, and embedded systems while continuously learning and creating.',
+      tech: ['ESP32', 'IoT', 'Automation'],
+    },
+  ],
+
   education: [
     {
       title: 'Graduation Certificate of Systems Development',
@@ -179,14 +183,14 @@ export const resume = {
     },
   ],
 
-  certifications: [
-    { title: 'Learning Vue.js', issuer: 'LinkedIn', date: '2021-06' },
-    { title: 'Test-Driven Development in Django', issuer: 'LinkedIn', date: '2021-08' },
-    { title: 'Python for Android, iOS, Win, Linux and Mac', issuer: 'Udemy', date: '2021-08' },
-    { title: 'Deploying Django Apps: Make Your Site Go Live', issuer: 'LinkedIn', date: '2021-09' },
-    { title: 'Building RESTful Web APIs with Django', issuer: 'LinkedIn', date: '2021-09' },
-    { title: 'Become a Django Developer', issuer: 'LinkedIn', date: '2021-09' },
-  ],
+  // certifications: [
+  //   { title: 'Learning Vue.js', issuer: 'LinkedIn', date: '2021-06' },
+  //   { title: 'Test-Driven Development in Django', issuer: 'LinkedIn', date: '2021-08' },
+  //   { title: 'Python for Android, iOS, Win, Linux and Mac', issuer: 'Udemy', date: '2021-08' },
+  //   { title: 'Deploying Django Apps: Make Your Site Go Live', issuer: 'LinkedIn', date: '2021-09' },
+  //   { title: 'Building RESTful Web APIs with Django', issuer: 'LinkedIn', date: '2021-09' },
+  //   { title: 'Become a Django Developer', issuer: 'LinkedIn', date: '2021-09' },
+  // ],
 }
 
 export default resume

@@ -19,7 +19,15 @@ const icon = computed(() => (props.item.category === 'software' ? 'bi-code-slash
 
     <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-1">
       <div>
-        <h3 class="h5 mb-0">{{ item.role }}</h3>
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <h3 class="h5 mb-0">{{ item.role }}</h3>
+          <span
+            v-if="item.employmentType"
+            class="badge rounded-pill text-bg-light border text-secondary fw-medium"
+          >
+            {{ item.employmentType }}
+          </span>
+        </div>
         <div class="text-primary fw-semibold">{{ item.company }}</div>
       </div>
       <span class="cv-period">
@@ -28,13 +36,19 @@ const icon = computed(() => (props.item.category === 'software' ? 'bi-code-slash
       </span>
     </div>
 
-    <ul class="cv-highlights mt-2">
+    <ul class="cv-highlights mt-2" :class="{ 'no-print': item.printHighlights?.length }">
       <li
         v-for="(h, i) in item.highlights"
         v-show="expanded || i < VISIBLE"
         :key="i"
-        :class="{ 'print-show': i >= VISIBLE }"
+        :class="{ 'print-show': !item.printHighlights?.length && i >= VISIBLE }"
       >
+        {{ h }}
+      </li>
+    </ul>
+
+    <ul v-if="item.printHighlights?.length" class="cv-highlights mt-2 print-only">
+      <li v-for="(h, i) in item.printHighlights" :key="i">
         {{ h }}
       </li>
     </ul>

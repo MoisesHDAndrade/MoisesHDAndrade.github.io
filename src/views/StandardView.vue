@@ -4,9 +4,7 @@ import resume from '@/data/resume'
 import ProfileHero from '@/components/standard/ProfileHero.vue'
 import ResumeSection from '@/components/standard/ResumeSection.vue'
 import ExperienceItem from '@/components/standard/ExperienceItem.vue'
-import { formatMonth } from '@/utils/date'
-
-const { profile, experience, skills, languages, education, certifications } = resume
+const { profile, experience, iot, skills, languages, education } = resume
 const year = new Date().getFullYear()
 </script>
 
@@ -27,6 +25,22 @@ const year = new Date().getFullYear()
           </ol>
         </ResumeSection>
 
+        <ResumeSection v-if="iot?.length" title="Hardware & IoT" icon="bi-cpu">
+          <div v-for="item in iot" :key="item.title">
+            <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+              <div>
+                <h3 class="h5 mb-0">{{ item.title }}</h3>
+                <div class="text-primary fw-semibold">{{ item.platform }}</div>
+              </div>
+              <span class="cv-period">Personal Project</span>
+            </div>
+            <p class="text-secondary mt-2 mb-2">{{ item.description }}</p>
+            <div v-if="item.tech?.length" class="d-flex flex-wrap gap-1">
+              <span v-for="t in item.tech" :key="t" class="cv-skill">{{ t }}</span>
+            </div>
+          </div>
+        </ResumeSection>
+
         <ResumeSection title="Education" icon="bi-mortarboard">
           <div v-for="ed in education" :key="ed.title">
             <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
@@ -44,10 +58,12 @@ const year = new Date().getFullYear()
       <!-- Side column -->
       <div id="skills" class="col-lg-4 order-lg-1">
         <ResumeSection title="Skills" icon="bi-tools">
-          <div v-for="group in skills" :key="group.group" class="mb-3">
-            <div class="cv-skill-group-title">{{ group.group }}</div>
-            <div class="d-flex flex-wrap gap-1">
-              <span v-for="s in group.items" :key="s" class="cv-skill">{{ s }}</span>
+          <div class="cv-skills-body">
+            <div v-for="group in skills" :key="group.group" class="mb-3">
+              <div class="cv-skill-group-title">{{ group.group }}</div>
+              <div class="d-flex flex-wrap gap-1">
+                <span v-for="s in group.items" :key="s" class="cv-skill">{{ s }}</span>
+              </div>
             </div>
           </div>
         </ResumeSection>
@@ -60,7 +76,7 @@ const year = new Date().getFullYear()
           </ul>
         </ResumeSection>
 
-        <ResumeSection title="Certifications" icon="bi-patch-check">
+        <!-- <ResumeSection title="Certifications" icon="bi-patch-check">
           <ul class="list-unstyled mb-0 d-grid gap-3">
             <li v-for="cert in certifications" :key="cert.title">
               <div class="fw-semibold lh-sm">{{ cert.title }}</div>
@@ -69,7 +85,7 @@ const year = new Date().getFullYear()
               </div>
             </li>
           </ul>
-        </ResumeSection>
+        </ResumeSection> -->
       </div>
     </div>
 

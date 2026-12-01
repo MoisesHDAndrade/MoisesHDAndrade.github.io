@@ -7,11 +7,15 @@ import resume from '@/data/resume'
 // becomes a building/zone in the pixel world.
 const zones = [
   { id: 'summary', label: 'About Me', count: 1 },
-  { id: 'experience', label: 'Career', count: resume.experience.length },
-  { id: 'skills', label: 'Skills', count: resume.skills.reduce((n, g) => n + g.items.length, 0) },
-  { id: 'education', label: 'Education', count: resume.education.length },
-  { id: 'certifications', label: 'Certs', count: resume.certifications.length },
-]
+  { id: 'experience', label: 'Career', count: resume.experience?.length ?? 0 },
+  {
+    id: 'skills',
+    label: 'Skills',
+    count: (resume.skills ?? []).reduce((n, g) => n + g.items.length, 0),
+  },
+  { id: 'education', label: 'Education', count: resume.education?.length ?? 0 },
+  { id: 'certifications', label: 'Certs', count: resume.certifications?.length ?? 0 },
+].filter((z) => z.count > 0)
 </script>
 
 <template>
